@@ -1,0 +1,27 @@
+# Licence mapping for authored paths in this repository.
+# The skill, scripts, config, and tests are Apache-2.0; documentation and the bundled data catalogue are CC-BY-4.0.
+# Standard third-party licence texts (LICENSE, LICENSE-docs, skills/*/references/LICENSE-docs) carry their own terms.
+version = 1
+
+[[annotations]]
+path = [
+    ".gitignore",
+    "NOTICE",
+    "REUSE.toml",
+    "skills.sh.json",
+    "scripts/**",
+    "tests/**",
+    "skills/**/*.md",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Latent Trace"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = [
+    "README.md",
+    "skills/find-public-records/references/Data_Catalogue.md",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Latent Trace"
+SPDX-License-Identifier = "CC-BY-4.0"

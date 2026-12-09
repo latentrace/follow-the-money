@@ -1,0 +1,14 @@
+Follow the Money: Find Public Records (Latent Trace)
+Copyright 2026 Latent Trace
+
+Extracted and adapted from the Latent Trace toolkit (https://github.com/latentrace/toolkit).
+
+README.md and skills/find-public-records/references/Data_Catalogue.md are licensed under
+CC BY 4.0 (LICENSE-docs). Everything else authored in this repository, skill instructions and
+scripts included, is licensed under the Apache License, Version 2.0 (LICENSE). REUSE.toml maps
+each path.
+
+This skill references open records, public repositories, and third-party sources. Latent Trace
+makes no warranty or representation about the accuracy, completeness, currency, or legality of
+any listed source or output. Check every source, custodian term, and applicable law yourself.
+This repository is not affiliated with or endorsed by any listed custodian or aggregator.

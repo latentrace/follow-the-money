@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Find public records",
+      "description": "Locate where public records and open-data sources live for follow-the-money investigations (company owners, corporate registries, contracts, domestic and international courts, legislation, arbitration, campaign finance, lobbying, sanctions).",
+      "skills": [
+        "find-public-records"
+      ]
+    }
+  ]
+}
