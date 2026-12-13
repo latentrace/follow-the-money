@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate this standalone skills repository and optionally sync verbatim files from latentrace/toolkit.
+"""Validate this standalone skills repository and optionally sync verbatim files from latentrace/financial-osint.
 
     python3 scripts/check_and_sync.py                              # validate this repo
     python3 scripts/check_and_sync.py --sync-from ../toolkit       # refresh verbatim files, then validate
@@ -19,7 +19,7 @@ CONFIG_NAME = "skills.sh.json"
 SKILLS_DIR_NAME = "skills"
 EXPECTED_SKILLS = ("find-public-records",)
 
-# (path inside latentrace/toolkit, path inside this standalone repo)
+# (path inside latentrace/financial-osint, path inside this standalone repo)
 SYNC_FILES = (
     ("LICENSE", "LICENSE"),
     ("LICENSE-docs", "LICENSE-docs"),
@@ -141,7 +141,7 @@ def licence_of(reuse_path, rel_path):
 
 
 def sync_from_toolkit(repo_root=ROOT, toolkit_root=None):
-    """Copy verbatim files from a local latentrace/toolkit checkout into this repo."""
+    """Copy verbatim files from a local latentrace/financial-osint checkout into this repo."""
     repo_root = Path(repo_root)
     toolkit_root = Path(toolkit_root)
     copied = []
@@ -338,8 +338,8 @@ def check(repo_root=ROOT, toolkit_root=None):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--root", default=str(ROOT), help="skills repository root (default: this repo)")
-    ap.add_argument("--sync-from", help="path to a local latentrace/toolkit checkout to refresh verbatim files from")
-    ap.add_argument("--check-against", help="path to a local latentrace/toolkit checkout to verify byte-equality against")
+    ap.add_argument("--sync-from", help="path to a local latentrace/financial-osint checkout to refresh verbatim files from")
+    ap.add_argument("--check-against", help="path to a local latentrace/financial-osint checkout to verify byte-equality against")
     args = ap.parse_args(argv)
     if args.sync_from:
         copied = sync_from_toolkit(args.root, args.sync_from)
