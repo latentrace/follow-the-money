@@ -26,7 +26,7 @@ The page is large (over 200 sources across more than 18,000 words), so search it
 
 Give each row's id, source, custodian, what it answers, the country it covers, what it costs, whether it needs an API key, how to reach it, its licence, its status and its tier, with the rows that hold the most of the question first. `Keys:` in a row names the identifiers the source joins on. It never names a credential. Whether a source takes an API key is in the API key column: `none`, `free key`, `paid key` or `account`, which is a sign-in or an approved application.
 
-The `Status` column (such as `tested-client`, `per-job`, `held`, or `connector`) reflects Latent Trace's full toolkit and maintainer sessions, not this standalone skill. Where a row names a toolkit command or local script (such as a module under `wt/sources/` or a script under `tools/` like `tools/lt.py` or `tools/media_meta.py`), say that it requires the full Latent Trace toolkit (<https://github.com/latentrace/toolkit>), and give the source's own address from the row when one exists.
+The `Status` column (such as `tested-client`, `per-job`, `held`, or `connector`) reflects Latent Trace's full toolkit and maintainer sessions, not this standalone skill. Where a row names a toolkit command or local script (such as a module under `wt/sources/` or a script under `tools/` like `tools/lt.py` or `tools/media_meta.py`), say that it requires the full Latent Trace toolkit (<https://github.com/latentrace/financial-osint>), and give the source's own address from the row when one exists.
 
 ## Narrow by country, cost or key
 
